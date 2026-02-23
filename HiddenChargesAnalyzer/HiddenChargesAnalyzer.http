@@ -1,0 +1,6 @@
+@HiddenChargesAnalyzer_HostAddress = http://localhost:5192
+
+GET {{HiddenChargesAnalyzer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
